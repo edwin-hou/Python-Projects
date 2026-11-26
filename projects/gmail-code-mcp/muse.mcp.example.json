@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gmail-codes": {
+      "command": "C:/tools/gmail-code-mcp/.venv/Scripts/python.exe",
+      "args": ["-m", "gmail_code_mcp", "serve"],
+      "env": {
+        "GMAIL_CODE_MCP_DATA_DIR": "C:/tools/gmail-code-mcp/.private",
+        "GMAIL_CODE_MCP_EXPECTED_MAILBOX": "your-account@gmail.com"
+      }
+    }
+  }
+}

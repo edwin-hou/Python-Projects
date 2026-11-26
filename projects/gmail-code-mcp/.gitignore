@@ -1,0 +1,13 @@
+.venv/
+.private/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+client_secret*.json
+credentials*.json
+token*.json
+*.dpapi
+mcp.local.json
+codex.local.toml

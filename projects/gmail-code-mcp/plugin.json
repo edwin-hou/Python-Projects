@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gmail-code-mcp",
+  "version": "0.1.0",
+  "description": "Retrieve recent Gmail verification-code candidates using local read-only OAuth authorization.",
+  "author": {"name": "Edwin Hou"},
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gmail Verification Codes",
+        "shortDescription": "Read recent email codes",
+        "longDescription": "A Windows-local stdio MCP server that returns verification codes from one expected sender within a short time window. OAuth credentials are protected by Windows DPAPI.",
+        "developerName": "Edwin Hou",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "Find the recent Gmail verification code for the service I am signing in to."
+      }
+    }
+  }
+}
